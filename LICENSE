@@ -1,0 +1,13 @@
+Copyright (c) Bramfitt Tech Labs. All rights reserved.
+
+This package is proprietary. It is licensed only for connecting to Kaitet under a Kaitet
+subscription or trial. You may install and run it for that purpose. You may not modify or
+redistribute it, or use it with any other service, and you may not decompile, disassemble or
+reverse engineer it, or attempt to derive its source code or rules, except where applicable law
+expressly permits this despite this restriction.
+
+The App Layer Scanner inside this package (node_modules/@bramfitt-tech-labs/app-scanner) has its
+own LICENSE file. Other third-party packages are under their own licences.
+
+THIS PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXCEPT AS A WRITTEN AGREEMENT
+WITH BRAMFITT TECH LABS PROVIDES.
